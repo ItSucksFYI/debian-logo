@@ -3,7 +3,7 @@
 **A different look for a familiar operating system.**
 
 <p align="center">
-  <img src="./debian-logo.png" alt="Unofficial Debian Linux logo concept" width="70%">
+  <img src="./debian-logo.png" alt="Unofficial Debian Linux logo concept" width="100%">
 </p>
 
 ## About
